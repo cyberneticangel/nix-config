@@ -9,6 +9,7 @@
     ./ghostty.nix
     ./git.nix
     ./ssh.nix
+    ./opencode.nix
   ];
 
   home.username = username;
