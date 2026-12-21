@@ -10,6 +10,7 @@
     ./git.nix
     ./ssh.nix
     ./opencode.nix
+    ./neovim.nix
   ];
 
   home.username = username;

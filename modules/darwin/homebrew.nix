@@ -11,6 +11,7 @@
     casks = [
       "ghostty"
       "font-jetbrains-mono-nerd-font"
+      "karabiner-elements"
     ];
   };
 }

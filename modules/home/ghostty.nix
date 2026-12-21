@@ -1,9 +1,9 @@
 {
   xdg.configFile."ghostty/config".text = ''
     font-family = JetBrainsMono Nerd Font
-    font-size = 13
+    font-size = 12
 
-    theme = TokyoNight Storm
+    theme = Tomorrow Night Bright
 
     window-padding-x = 10
     window-padding-y = 10
@@ -12,7 +12,11 @@
     cursor-style-blink = false
 
     shell-integration = zsh
-    macos-option-as-alt = true
+    shell-integration-features = no-cursor
+    macos-option-as-alt = left
+
+    custom-shader = /Users/dylan/.config/ghostty/shaders/ghostty/cursor_warp.glsl
+    custom-shader-animation = always
 
     scrollback-limit = 10000000
   '';
