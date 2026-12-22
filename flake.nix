@@ -26,8 +26,17 @@
     }:
     let
       username = "dylan";
+      system = "aarch64-darwin";
+      pkgs = nixpkgs.legacyPackages.${system};
     in
     {
+      devShells.${system} = {
+        c = import ./devshells/c { inherit pkgs; };
+        cpp = import ./devshells/cpp { inherit pkgs; };
+        rust = import ./devshells/rust { inherit pkgs; };
+        zig = import ./devshells/zig { inherit pkgs; };
+      };
+
       darwinConfigurations.machine = nix-darwin.lib.darwinSystem {
         specialArgs = {
           inherit inputs username;
@@ -53,4 +62,3 @@
       };
     };
 }
-
