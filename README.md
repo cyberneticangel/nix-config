@@ -4,6 +4,8 @@ Dylan's macOS configuration for Apple silicon Macs. [nix-darwin](https://github.
 
 ![macOS desktop screenshot](desktop.png)
 
+![Second macOS desktop screenshot](desktop2.png)
+
 ## Installation
 
 1. If needed, install the Xcode Command Line Tools with `xcode-select --install`. Then install [Nix](https://nixos.org/download/#nix-install-macos) and [Homebrew](https://brew.sh/). Open a new terminal and run `nix --version` and `brew --version` to confirm both commands are available.
